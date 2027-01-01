@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 304" width="1080" height="304" role="img" aria-labelledby="title">
+  <title id="title">Suraj Miskin | Python automation and ADAS validation</title>
+  <defs>
+    <radialGradient id="sky" cx="77%" cy="53%" r="65%">
+      <stop stop-color="#fe845f"/><stop offset=".32" stop-color="#703867"/>
+      <stop offset=".63" stop-color="#25204c"/><stop offset="1" stop-color="#0a1127"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffeb9b"/><stop offset="1" stop-color="#ff536f"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#080e21"/><stop offset=".37" stop-color="#0b1028"/>
+      <stop offset=".62" stop-color="#0b1028" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#a05670"/><stop offset=".27" stop-color="#382e58"/><stop offset="1" stop-color="#11162e"/>
+    </linearGradient>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ffd1a0"/><stop offset=".2" stop-color="#917fa1"/>
+      <stop offset=".5" stop-color="#38385c"/><stop offset="1" stop-color="#15172e"/>
+    </linearGradient>
+    <pattern id="stars" width="167" height="87" patternUnits="userSpaceOnUse">
+      <path stroke="#dcdcff" stroke-linecap="round" d="M14 20h.6m59 12h.3m80 44h.5M120 12h.3M51 65h.1M95 56h.2"/>
+    </pattern>
+    <style>
+      .lane { animation: travel 1.6s linear infinite }
+      .scan { animation: pulse 3s ease-in-out infinite }
+      @keyframes travel { to { stroke-dashoffset: -52 } }
+      @keyframes pulse { 50% { opacity: .25 } }
+      @media (prefers-reduced-motion: reduce) { .lane,.scan { animation: none } }
+    </style>
+  </defs>
+  <rect width="1080" height="304" fill="url(#sky)"/>
+  <rect width="1080" height="145" fill="url(#stars)" opacity=".62"/>
+  <circle cx="830" cy="121" r="79" fill="url(#sun)"/>
+  <path stroke="#9e4863" d="M745 105h170m-170 10h170m-170 11h170m-170 12h170" stroke-width="3"/>
+  <path fill="#54305a" d="M400 170L608 92l57 25 38-10 83 46 34-7 53 6 87-56 24 7 68-54 28 17v110Z"/>
+  <path fill="#251e44" stroke="#ac5980" d="M410 105l109-49 56 42 32-8 88 52 39-7 73 29 60-5 80-38 30 3 106-49v231H410Z"/>
+  <path fill="#101631" d="M405 93l181 25 49 22 42-2 109 29 116-6 60-25 29 3 89-33v200H405Z"/>
+  <path fill="url(#road)" d="M820 166h20l310 138H480Z"/>
+  <g fill="none" stroke="#57f3ed">
+    <path d="M820 166L480 304M840 166l310 138" stroke-width="4"/>
+    <path d="M789 166L410 271M871 166l231 70" opacity=".45"/>
+    <path d="M823 166L640 304M837 166l183 138" stroke-width="3" stroke-dasharray="30 22" class="lane"/>
+    <path d="M823 166L640 304H1020L837 166Z" fill="#26f5f5" fill-opacity=".09" stroke="none"/>
+    <g class="scan" opacity=".8">
+      <path d="M688 266Q830 230 972 266M710 248Q830 220 950 248M735 230Q830 210 925 230"/>
+      <path stroke-width="2" d="M739 206v-16h16m150 0h16v16m0 37v16h-16m-150 0h-16v-16"/>
+    </g>
+  </g>
+  <!-- Rear view -->
+  <g transform="translate(830 200)">
+    <ellipse cy="51" rx="83" ry="7" fill="#0a1023"/>
+    <rect x="-70" y="28" width="22" height="24" rx="5" fill="#070c19"/>
+    <rect x="48" y="28" width="22" height="24" rx="5" fill="#070c19"/>
+    <path fill="url(#paint)" stroke="#cea2be" d="M-72 34L-71 17 -57 10 -41 -9Q-35 -15 0 -15T41 -9L57 10 71 17 72 34 65 44H-65Z"/>
+    <path fill="#12152e" d="M-50 8L-38 -8Q-34 -11 0 -11T38 -8L50 8Z"/>
+    <path fill="#424163" d="M-46 6l11-13h64L-5 6Z"/>
+    <path fill="#080f21" d="M-69 16L0 21 69 16 65 28H-65ZM-64 37H64L54 46H-54Z"/>
+    <path stroke="#ff2959" stroke-width="6" fill="none" d="M-68 19L-36 23H36L68 19"/>
+    <path stroke="#ffdfb7" stroke-width="2" fill="none" d="M-68 18L-36 22H36L68 18"/>
+    <rect x="-12" y="29" width="24" height="6" rx="1" fill="#caddf6"/>
+  </g>
+  <rect width="1080" height="304" fill="url(#shade)"/>
+  <g font-family="Consolas, monospace" font-size="19" letter-spacing="3" fill="#64efdf">
+    <path d="M50 53l10 9-10 9m16 0h13" stroke="#64efdf" stroke-width="3" fill="none"/>
+    <text x="96" y="69">SURAJVMISKIN</text>
+    <text x="50" y="250" fill="#b4bbd7" font-size="17">BENGALURU, INDIA</text>
+  </g>
+  <text x="46" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-3" fill="#fff7ef">Suraj Miskin</text>
+  <text x="50" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#99f6ee">Python Automation &amp; ADAS Validation</text>
+</svg>
