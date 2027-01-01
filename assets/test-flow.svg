@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="164" viewBox="0 0 960 164" role="img" aria-labelledby="title">
+  <title id="title">From test case to report: run tests, capture network data, decode signals and report results.</title>
+  <style>
+    text { font: 600 23px 'Segoe UI', sans-serif; fill: #f6f7ff; text-anchor: middle }
+    .data { stroke-dasharray: 8 32; animation: flow 1.8s linear infinite }
+    .cursor { animation: sweep 4s ease-in-out infinite alternate }
+    @keyframes flow { to { stroke-dashoffset: -80 } }
+    @keyframes sweep { to { transform: translateX(80px) } }
+    @media (prefers-reduced-motion: reduce) { .data, .cursor { animation: none } }
+  </style>
+  <rect width="960" height="164" rx="14" fill="#0b1028"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3">
+    <path id="track" d="M183 64h114m126 0h114m126 0h114" stroke="#353859"/>
+    <use href="#track" class="data" stroke="#65f2e0"/>
+    <g stroke="#65f2e0">
+      <rect x="82" y="36" width="76" height="56" rx="7"/>
+      <path d="M95 53l13 11-13 11m21 0h20"/>
+      <path d="M320 64h13l7-16 11 34 12-48 11 49 9-19h17"/>
+      <path d="M561 84h16V61h24V45h22v27h16"/>
+      <path d="M808 34h44v60h-56V34h12m3 16h23m-23 13h16m-16 13h12"/>
+    </g>
+    <g stroke="#ff9a75">
+      <circle cx="363" cy="34" r="4" fill="#ff9a75"/>
+      <path class="cursor" d="M560 34v60" stroke-width="2"/>
+      <circle cx="856" cy="78" r="17" fill="#0b1028"/>
+      <path d="M848 78l6 6 10-12"/>
+    </g>
+  </g>
+  <text x="120" y="133">Run tests</text>
+  <text x="360" y="133">Capture logs</text>
+  <text x="600" y="133">Decode signals</text>
+  <text x="840" y="133">Build report</text>
+</svg>
